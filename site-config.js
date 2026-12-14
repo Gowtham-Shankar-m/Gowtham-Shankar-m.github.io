@@ -7,8 +7,8 @@ window.SITE = {
 
   // One string per paragraph on the About page.
   about: [
-    "I'm Gowtham Shankar, a photographer working across travel, portraits and sports.",
-    "For portrait sessions, events or sports coverage, get in touch. I'm happy to talk about your project."
+    "I'm Gowtham Shankar, a photographer based in Linz, working across events, sports, dance and stage, and travel.",
+    "For events, sports or stage coverage, get in touch. I'm happy to talk about your project."
   ],
 
   // Shown under "Camera" on the About page.
@@ -23,5 +23,5 @@ window.SITE = {
 
   email: "gowthamshankarau@gmail.com",
   phone: "+43 677 62333439",
-  instagram: ""    // e.g. "https://www.instagram.com/yourhandle"
+  instagram: "https://www.instagram.com/nunc.stans._/"    // e.g. "https://www.instagram.com/yourhandle"
 };
